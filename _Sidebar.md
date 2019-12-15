@@ -1,4 +1,4 @@
 - [Home](https://github.com/rafinhacarneiro/appgini-api/wiki)
-- Common _GET_ attributes
+- Common _READ_ attributes
 - v2
 - v3

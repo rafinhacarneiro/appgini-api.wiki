@@ -5,6 +5,6 @@
 - [v3](https://github.com/rafinhacarneiro/appgini-api/wiki/v3)
   - [POST (Create)](https://github.com/rafinhacarneiro/appgini-api/wiki/POST-(Create))
   - [GET (Read)](https://github.com/rafinhacarneiro/appgini-api/wiki/Common-READ-attributes)
-  - [PATCH (Update)]()
+  - [PATCH (Update)](https://github.com/rafinhacarneiro/appgini-api/wiki/PATCH-(Update))
   - [PUT (Upsert)]()
   - [DELETE (Delete)]()

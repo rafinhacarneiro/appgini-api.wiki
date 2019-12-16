@@ -1,7 +1,7 @@
 ```json
 {
    "update": "your-table",
-   "id": 123
+   "id": 123,
    "info": {
       "field1": "value1",
       "field2": "value2",

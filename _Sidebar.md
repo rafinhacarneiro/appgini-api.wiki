@@ -1,4 +1,5 @@
 - [Home](https://github.com/rafinhacarneiro/appgini-api/wiki)
+- [Settings](https://github.com/rafinhacarneiro/appgini-api/wiki/Settings)
 - Common _READ_ attributes
 - v2
 - v3

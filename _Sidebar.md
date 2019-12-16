@@ -6,5 +6,5 @@
   - [POST (Create)](https://github.com/rafinhacarneiro/appgini-api/wiki/POST-(Create))
   - [GET (Read)](https://github.com/rafinhacarneiro/appgini-api/wiki/Common-READ-attributes)
   - [PATCH (Update)](https://github.com/rafinhacarneiro/appgini-api/wiki/PATCH-(Update))
-  - [PUT (Upsert)]()
-  - [DELETE (Delete)]()
+  - [PUT (Upsert)](https://github.com/rafinhacarneiro/appgini-api/wiki/PUT-(Upsert))
+  - [DELETE (Delete)](https://github.com/rafinhacarneiro/appgini-api/wiki/DELETE-(Delete))

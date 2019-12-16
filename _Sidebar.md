@@ -3,7 +3,7 @@
 - [Common _READ_ attributes](https://github.com/rafinhacarneiro/appgini-api/wiki/Common-READ-attributes)
 - [v2](https://github.com/rafinhacarneiro/appgini-api/wiki/v2)
 - [v3](https://github.com/rafinhacarneiro/appgini-api/wiki/v3)
-  - [POST (Create)]()
+  - [POST (Create)](https://github.com/rafinhacarneiro/appgini-api/wiki/POST-(Create))
   - [GET (Read)](https://github.com/rafinhacarneiro/appgini-api/wiki/Common-READ-attributes)
   - [PATCH (Update)]()
   - [PUT (Upsert)]()
